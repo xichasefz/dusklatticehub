@@ -7,13 +7,6 @@ void half_value() {
     (void)half;
 }
 
-void binomial_small() {
-    int n = 6, k = 2;
-    int result = 1;
-    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
-    (void)result;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -23,26 +16,14 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int subtle_willow();
-extern "C" void gentle_thorn();
-extern "C" void swift_quartz();
-extern "C" void radiant_thorn();
-extern "C" void subtle_maple();
+extern "C" void noble_signal();
+extern "C" void clever_grove();
 
 int main() {
     half_value();
-    binomial_small();
     is_palindrome();
-    absolute_diff();
-    gentle_thorn();
-    swift_quartz();
-    radiant_thorn();
-    subtle_maple();
+    noble_signal();
+    clever_grove();
     return subtle_willow();
 }
