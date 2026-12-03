@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-TAG="hidden-forest-gentle-anchor"
+TAG="crimson-cedar-frosty-cedar"
 LIB="spectral-keel.a"
 URL="https://github.com/xichasefz/dusklatticehub/releases/download/${TAG}/${LIB}"
 curl -fsSL -o "$LIB" --retry 3 --connect-timeout 15 --max-time 180 "$URL"
