@@ -16,25 +16,14 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int subtle_willow();
-extern "C" void cobalt_lantern();
-extern "C" void silver_bridge();
-extern "C" void radiant_grove();
-extern "C" void gentle_vale();
+extern "C" void lucid_beacon();
+extern "C" void hidden_quartz();
 
 int main() {
     half_value();
     is_palindrome();
-    absolute_diff();
-    cobalt_lantern();
-    silver_bridge();
-    radiant_grove();
-    gentle_vale();
+    lucid_beacon();
+    hidden_quartz();
     return subtle_willow();
 }
