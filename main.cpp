@@ -16,13 +16,6 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void binomial_small() {
-    int n = 6, k = 2;
-    int result = 1;
-    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
-    (void)result;
-}
-
 void absolute_diff() {
     int a = 41, b = 90;
     int diff = (a > b) ? (a - b) : (b - a);
@@ -30,19 +23,18 @@ void absolute_diff() {
 }
 
 extern "C" int subtle_willow();
-extern "C" void bright_compass();
-extern "C" void vivid_compass();
-extern "C" void frost_cove();
-extern "C" void cobalt_ember();
+extern "C" void cobalt_lantern();
+extern "C" void silver_bridge();
+extern "C" void radiant_grove();
+extern "C" void gentle_vale();
 
 int main() {
     half_value();
     is_palindrome();
-    binomial_small();
     absolute_diff();
-    bright_compass();
-    vivid_compass();
-    frost_cove();
-    cobalt_ember();
+    cobalt_lantern();
+    silver_bridge();
+    radiant_grove();
+    gentle_vale();
     return subtle_willow();
 }
